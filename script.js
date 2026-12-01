@@ -4,20 +4,14 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  // ── INJECT EMBEDDED IMAGES ──────────────
-  // Profile photo (base64 from data.js)
-  const profileImg = document.getElementById('profileImg');
-  const galleryProfileImg = document.getElementById('galleryProfileImg');
-  const photoModalImg = document.getElementById('photoModalImg');
-  if (profileImg && typeof PROFILE_IMG !== 'undefined') {
-    profileImg.src = 'data:image/jpeg;base64,' + PROFILE_IMG;
-  }
-  if (galleryProfileImg && typeof PROFILE_IMG !== 'undefined') {
-    galleryProfileImg.src = 'data:image/jpeg;base64,' + PROFILE_IMG;
-  }
-  if (photoModalImg && typeof PROFILE_IMG !== 'undefined') {
-    photoModalImg.src = 'data:image/jpeg;base64,' + PROFILE_IMG;
-  }
+// ── LOAD PROFILE IMAGES ──────────────────
+const profileImg = document.getElementById('profileImg');
+const galleryProfileImg = document.getElementById('galleryProfileImg');
+const photoModalImg = document.getElementById('photoModalImg');
+
+if (profileImg) profileImg.src = 'profile.jpg';
+if (galleryProfileImg) galleryProfileImg.src = 'profile.jpg';
+if (photoModalImg) photoModalImg.src = 'profile.jpg';
 
   // ── THEME TOGGLE ────────────────────────
   const html = document.documentElement;
